@@ -3,7 +3,7 @@
 #   docker build -f apps/api/Dockerfile -t app-api .
 
 # --- manifests ---------------------------------------------------------------
-FROM oven/bun:1.4.4-alpine AS manifests
+FROM oven/bun:1.4.5-alpine AS manifests
 WORKDIR /app
 COPY package.json bun.lock bunfig.toml ./
 COPY apps/api/package.json apps/api/
