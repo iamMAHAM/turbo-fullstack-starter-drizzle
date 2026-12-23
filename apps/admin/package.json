@@ -15,7 +15,7 @@
 		"@app/i18n": "workspace:*",
 		"@app/schemas": "workspace:*",
 		"better-auth": "^1.7.18",
-		"i18next": "^26.7.2",
+		"i18next": "^27.2.15",
 		"next": "^16.4.5",
 		"react": "19.3.0",
 		"react-dom": "19.3.0",
